@@ -5,5 +5,5 @@
 3. [Лабораторная работа №3 «BASH: ПОТОКИ ДАННЫХ. ПРОГРАММИРОВАНИЕ»](https://github.com/11ALX11/OS/blob/master/OSiSP/Lab3.pdf)
 4. [Лабораторная работа №4 «GCC. ПРОЦЕССЫ»](https://github.com/11ALX11/OS/blob/master/OSiSP/Lab%204.pdf)
 
-[Папка](https://github.com/11ALX11/OS/tree/master/OSiSP) с пдф заданий.
+[Папка](https://github.com/11ALX11/OS/tree/master/Tasks) с пдф заданий.
 
